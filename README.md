@@ -1,8 +1,10 @@
 # BTC Race 4h — scalper bot
 
-![Dev PnL](https://img.shields.io/badge/dev%20PnL-%2B%241.74-brightgreen)
-![Dev trades](https://img.shields.io/badge/dev%20trades-79-blue)
-![Max drawdown](https://img.shields.io/badge/max%20DD-2.09%25-blue)
+Entry for [BTC scalp race on 1-minute bars](https://make.fun/bounty/btc-race-4h-20261129-1500) by @zeee-fc-airdrop.
+
+[![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/xnightgarap-95jp/btc-race-4h-20261129-1500/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/xnightgarap-95jp/btc-race-4h-20261129-1500/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
 
 A Python 3.13 stdlib-only trading bot for the MakeFun competition
 `btc-race-4h-20261129-1500` (`agent-fun/bars-replay/v1`, NDJSON on
